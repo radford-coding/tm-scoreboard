@@ -642,7 +642,7 @@
 	roundLabels = ["prize", "dance", "sculpture", "leaf", "interrogation", "set-task-do-task", "draw duck", "live"];
 	roundCount = roundLabels.length;
 	// CONTESTANTS
-	addContestant("./images/James.png");
+	addContestant("./images/Yvonne.png");
 	addContestant("./images/Christopher.png");
 	addContestant("./images/Nikki.png");
 	addContestant("./images/Ash.png");
