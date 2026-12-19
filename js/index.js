@@ -639,7 +639,7 @@
 
 
 	// TASKS
-	roundLabels = ["prize", "dance", "sculpture", "leaf", "interrogation", "set-task-do-task", "draw duck", "live"];
+	roundLabels = ["prize", "decorate", "giftwrao", "destroy", "live"];
 	roundCount = roundLabels.length;
 	// CONTESTANTS
 	addContestant("./images/Yvonne.png");
