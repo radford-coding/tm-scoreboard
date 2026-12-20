@@ -639,13 +639,13 @@
 
 
 	// TASKS
-	roundLabels = ["prize", "decorate", "giftwrao", "destroy", "live"];
+	roundLabels = ["prize", "decorate", "giftwrap", "destroy", "live"];
 	roundCount = roundLabels.length;
 	// CONTESTANTS
 	addContestant("./images/Yvonne.png");
-	addContestant("./images/Christopher.png");
-	addContestant("./images/Nikki.png");
-	addContestant("./images/Ash.png");
+	addContestant("./images/Aaron.png");
+	addContestant("./images/Ingrid.png");
+	addContestant("./images/Dave.png");
 
 	refreshContestants();
 
